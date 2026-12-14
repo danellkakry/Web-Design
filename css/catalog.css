@@ -1,0 +1,220 @@
+@font-face {
+  font-family: "Comfortaa";
+  src: url("../fonts/comfortaa.ttf");
+  font-weight: 300 700;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  font-family: "Comfortaa", sans-serif;
+  font-size: 24px;
+  color: #3a342e;
+  background-color: #fbf5e8;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: #3a342e;
+  text-decoration: none;
+}
+
+.container, section {
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.container {
+  display: grid;
+  gap: 20px;
+}
+
+.logo {
+  display: grid;
+  width: 154px;
+}
+
+.logo-image {
+  width: 100%;
+  height: 96px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  padding: 16px;
+  background: linear-gradient(#b5c2ab 50%, #fbf5e8);
+}
+
+.header-layout {
+  grid-template-columns: 154px minmax(0, 1fr);
+  align-items: center;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 75px), max-content));
+  justify-content: center;
+  align-content: start;
+  gap: 20px 64px;
+}
+
+.menu-item {
+  font-weight: 700;
+}
+
+.footer {
+  padding: 16px;
+  background: linear-gradient(#fbf5e8, #b5c2ab 50%);
+  color: #6b6157;
+  font-size: 16px;
+}
+
+.footer-layout {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  min-height: 198px;
+}
+
+.footer-column {
+  display: grid;
+  gap: 16px;
+}
+
+.footer-left {
+  align-content: space-between;
+}
+
+.footer-menu {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 40px), max-content));
+  gap: 20px 64px;
+  padding-top: 34px;
+}
+
+.footer-contacts {
+  max-width: 210px;
+  justify-self: end;
+  align-content: start;
+  padding-top: 34px;
+  text-align: right;
+}
+
+.footer-contact {
+  margin-bottom: 16px;
+}
+
+section {
+  padding: 80px 16px;
+}
+
+.title {
+  font-size: 64px;
+}
+
+.opisanie-kataloga {
+  margin: 16px 0 48px;
+}
+
+.kursy {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 20px;
+}
+
+.kartochka, .shag, .button {
+  box-shadow: 0 4px 12px #3a342eab;
+}
+
+.kartochka, .shag {
+  background-color: #f0e7da;
+  border: 3px solid #7c8f78;
+  border-radius: 24px;
+}
+
+.kartochka {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 8px;
+  padding: 17px;
+}
+
+.foto {
+  width: 100%;
+  aspect-ratio: 400 / 273;
+  object-fit: cover;
+  border-radius: 24px;
+  margin-bottom: 12px;
+}
+
+.nazvanie, .cena {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.opisanie {
+  font-size: 16px;
+}
+
+.niz-kartochki {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.button {
+  padding: 8px;
+  border: 2px solid #b5c2ab;
+  border-radius: 16px;
+  background-color: #b5c2ab;
+  font-weight: 700;
+  text-align: center;
+}
+
+.button:hover {
+  border-color: #7c8f78;
+}
+
+.button:active {
+  background-color: #7c8f78;
+  border-color: #7c8f78;
+  color: #fbf5e8;
+}
+
+.obuchenie {
+  padding-top: 24px;
+  padding-bottom: 105px;
+}
+
+.shagi {
+  display: grid;
+  grid-template-columns:
+    minmax(15%, 210px) minmax(0, 135px)
+    minmax(15%, 440px) minmax(0, 135px) minmax(15%, 210px);
+  max-width: 1130px;
+  margin: 64px auto 0;
+}
+
+.strelka {
+  width: 100%;
+  align-self: center;
+}
+
+.shag {
+  display: grid;
+  align-content: center;
+  gap: 8px;
+  min-height: 120px;
+  padding: 17px 8px;
+  text-align: center;
+}
+
+h3 {
+  font-size: 24px;
+  font-weight: 400;
+}
